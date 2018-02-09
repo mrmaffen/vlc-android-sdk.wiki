@@ -3,6 +3,7 @@ Welcome to the vlc-android-sdk wiki!
 # ## Example use
 
 // Display surface
+
 `private SurfaceView surfaceView;`
 
 `private SurfaceHolder holder;`
@@ -27,16 +28,18 @@ Welcome to the vlc-android-sdk wiki!
 `holder = surfaceView.getHolder();`
 
   // Create the player
+
 `libVLC = new LibVLC(context, options);`
 
 `mediaPlayer = new MediaPlayer(libVLC);`
 
  //Create the media
+
 `media = new Media(libVLC, AndroidUtil.LocationToUri(URL_TO_STREAM));`
 
 `mediaPlayer.setMedia(media);`
 
-   // Setup the surface
+// Setup the surface
 `surface = surfaceHolder.getSurface();`
 
 `vout = mediaPlayer.getVLCVout();`
