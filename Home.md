@@ -2,7 +2,7 @@ Welcome to the vlc-android-sdk wiki!
 
 # ## Example use
 
-    // Display surface
+// Display surface
 `private SurfaceView surfaceView;`
 
 `private SurfaceHolder holder;`
